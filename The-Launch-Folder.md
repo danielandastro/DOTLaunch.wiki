@@ -1,0 +1,1 @@
+The launch folder must contain a launch.list file, which contains all the catalogue strings for your programs, and the subfolders containing your program source. A sample launch folder in .zip format is provided on release, containing a test program
